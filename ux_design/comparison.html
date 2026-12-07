@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Porównanie modeli SI - UX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Porównanie modeli SI w UX</h1>
+
+  <form>
+
+    <!-- PYTANIE -->
+    <div>
+      <label>Pytania badawcze:</label>
+      <p>
+        Jak zaprojektować intuicyjny interfejs użytkownika?
+      </p>
+      <p>
+        Jakie błędy najczęściej popełnia się przy projektowaniu interfejsów użytkownika i jak ich unikać?
+      </p>
+      <p>
+        W jaki sposób można poprawić dostępność (accessibility) strony internetowej dla różnych użytkowników?
+      </p>
+    </div>
+    
+    <h1> Pytanie 1 </h1>
+    <!-- ODPOWIEDZI -->
+    <div>
+      <label>ChatGPT:</label>
+      <textarea rows="6" placeholder="
+Jak zaprojektować intuicyjny interfejs użytkownika?
+
+Projektowanie intuicyjnego interfejsu użytkownika (UI) polega na tym, żeby użytkownik nie musiał się zastanawiać, co zrobić dalej. Dobry UI „prowadzi za rękę”, nawet jeśli nikt go wcześniej nie widział.
+
+Poniżej masz najważniejsze zasady — konkretne i praktyczne 👇
+
+🧠 1. Myśl jak użytkownik (nie jak programista)
+Zastanów się: co użytkownik chce osiągnąć?
+
+Usuń wszystko, co nie jest potrzebne do celu
+
+Używaj prostego języka (np. „Zaloguj się”, a nie „Autoryzacja użytkownika”)
+
+👉 Pomocne podejście: „Czy moja babcia by to zrozumiała?”
+
+🧭 2. Zachowuj spójność
+Te same kolory = te same znaczenia
+
+Te same ikony = te same akcje
+
+Przyciski powinny wyglądać tak samo w całej aplikacji
+
+Przykład:
+
+Zielony = potwierdzenie
+
+Czerwony = błąd / anulowanie
+
+👁️ 3. Hierarchia wizualna (co jest ważne?)
+
+
+Najważniejsze elementy → większe, bardziej widoczne
+
+Używaj kontrastu, rozmiaru i odstępów
+
+Jeden główny przycisk na ekran (np. „Kup teraz”)
+
+✋ 4. Minimalizm (less is more)
+Usuń zbędne opcje
+
+Nie dawaj 10 przycisków, jeśli wystarczą 2
+
+Każdy element musi mieć sens
+
+👉 Zasada: jeśli coś możesz usunąć i dalej działa — usuń to
+
+🔁 5. Natychmiastowy feedback
+Użytkownik zawsze musi wiedzieć, co się dzieje:
+
+kliknięcie → animacja / zmiana koloru
+
+ładowanie → spinner / pasek postępu
+
+błąd → jasna informacja („Hasło za krótkie”)
+
+🧪 6. Testuj na ludziach
+Daj komuś aplikację bez tłumaczenia
+
+Obserwuj, gdzie się gubi
+
+Jeśli musi zapytać → UI nie jest intuicyjne
+
+📱 7. Dopasuj do urządzenia
+
+h>
+Mobile: duże przyciski, łatwe do kliknięcia kciukiem
+
+Desktop: więcej informacji na ekranie
+
+Responsywność = obowiązkowa
+
+🧩 8. Znane wzorce (nie wymyślaj koła na nowo)
+Użytkownicy już znają pewne schematy:
+
+🛒 koszyk w prawym górnym rogu
+
+🔍 lupa = wyszukiwanie
+
+☰ hamburger menu
+
+👉 Jeśli je zmienisz — użytkownik się pogubi
+
+⚡ 9. Szybkość i prostota
+UI musi działać szybko
+
+Unikaj zbędnych animacji
+
+Im mniej kroków → tym lepiej
+
+🎯 10. Jedna akcja = jeden cel
+Każdy ekran powinien mieć:
+
+jeden główny cel
+
+jeden główny przycisk
+
+💡 Bonus – szybki checklist
+Zadaj sobie pytania:
+
+Czy użytkownik wie co zrobić w 3 sekundy?
+
+Czy są tylko najważniejsze elementy?
+
+Czy wszystko działa tak, jak się spodziewa?
+
+Czy nie trzeba czytać instrukcji?
+
+Jeśli chcesz, mogę:
+
+przeanalizować Twój projekt (np. makietę z Figmy 👀)
+
+albo zaprojektować UI do Twojej aplikacji (np. tej mObywatel / biletowej) krok po kroku 👍
+
+
+
+
+"></textarea>
+    </div>
+
+    <div>
+      <label>DeepSeek:</label>
+      <textarea rows="6" placeholder='Jak zaprojektować intuicyjny interfejs użytkownika?
+Intuicyjny interfejs to taki, który użytkownik rozumie niemal natychmiast, bez zastanawiania się, jak ma go obsłużyć. Oto kluczowe zasady:
+
+1. Poznaj swoich użytkowników
+Twórz persony i mapy podróży użytkownika
+
+Przeprowadzaj badania i testy użyteczności
+
+Zbieraj feedback na bieżąco
+
+2. Stosuj znane wzorce i konwencje
+Nie wymyślaj koła na nowo – używaj standardowych ikon (lupa = szukaj, koszyk = zakupy)
+
+Trzymaj się typowego układu nawigacji (logo w lewym górnym rogu, menu poziome lub pionowe)
+
+3. Zapewnij spójność
+Jednakowe przyciski, czcionki, kolory i komunikaty w całej aplikacji
+
+Te same akcje powinny działać tak samo w różnych miejscach
+
+4. Daj wyraźne wskazówki wizualne (affordance)
+Przyciski powinny wyglądać jak klikalne (cień, kształt, kolor)
+
+Linki – podkreślenie lub wyróżnienie
+
+Pola formularzy – ramka i efekt focus
+
+5. Utrzymuj prostotę i minimalizm
+Usuń wszystko, co nie jest potrzebne
+
+Jedno główne zadanie na ekran
+
+Stosuj zasadę "mniej znaczy więcej"
+
+6. Projektuj z myślą o błędach
+Komunikaty błędów konkretne i pomocne (nie "błąd 404" tylko "Nie znaleziono strony, sprawdź adres")
+
+Pozwalaj cofnąć akcje (undo)
+
+Potwierdzaj destrukcyjne operacje
+
+7. Używaj hierarchii wizualnej
+Rozmiar, kolor, kontrast i odstępy prowadzą wzrok użytkownika
+
+Najważniejsze elementy – najbardziej widoczne
+
+8. Zadbaj o dostępność (WCAG)
+Wystarczający kontrast tekstu
+
+Obsługa klawiatury i czytników ekranu
+
+Nie polegaj wyłącznie na kolorze
+
+9. Daj natychmiastową informację zwrotną
+Przycisk zmienia stan po kliknięciu
+
+Loadery, animacje, toasty z potwierdzeniem akcji
+
+10. Testuj i iteruj
+Testy z prawdziwymi użytkownikami (nawet 5 osób ujawni większość problemów)
+
+Obserwuj, gdzie się mylą, i poprawiaj
+
+Dobre narzędzia do prototypowania: Figma, Sketch, Adobe XD, Balsamiq.
+Do testowania: UserTesting, Maze, Hotjar, Google Optimize.
+
+Pamiętaj: intuicyjność nie oznacza tak jak ja bym chciał – tylko tak, jak oczekuje tego użytkownik. Dlatego testowanie jest kluczowe.'></textarea>
+    </div>
+
+    <div>
+      <label>Perplexity:</label>
+      <textarea rows="6" placeholder='Intuicyjny interfejs użytkownika projektuje się, koncentrując się na człowieku, a nie na technologii: ma być prosty, spójny i zgodny z oczekiwaniami użytkownika, żeby nie musiał ani myśleć, ani „uczyć się” obsługi.
+
+Poniżej praktyczne zasady, które możesz od razu zastosować:
+
+1. Zacznij od użytkownika
+Zanim zaczniesz rysować, zdefiniuj grupy użytkowników, ich cele i typowe scenariusze (np. „zamówienie produktu”, „najświeższe newsy”).
+
+Zrób krótkie wywiady, ankiety lub analizę zachowań w analitykach.
+
+Narysuj user flow – czyli krok po kroku, co ma zrobić użytkownik, żeby osiągnąć swój cel.
+
+2. Utrzymuj prostotę i minimalizm
+Im mniej elementów, tym łatwiej zrozumieć, co i po co.
+
+Zostaw tylko to, co konieczne do realizacji zadania.
+
+Unikaj „featuritis” – nie każda funkcja musi się od razu pokazać na ekranie głównym.
+
+3. Zbuduj jasną hierarchię wizualną
+Pokaż, co jest najważniejsze, a co drugorzędne – za pomocą wielkości, kontrastu, koloru i odstępów.
+
+Najważniejsze akcje (np. „Zamów”, „Szukaj”) powinny być najbardziej widoczne.
+
+Użyj spójnych typograficznych i kolorowych konwencji (np. czerwony = usunięcie, zielony = zapisz).
+
+4. Dbaj o spójność wyglądu i języka
+Spójność buduje oczekiwania, a te czynią interfejs „naturalnym”.
+
+Używaj tych samych typów przycisków, ikon, marginesów i odstępów w całym systemie.
+
+Liczba wyborów i układ opcji powinna być podobny w każdym podobnym miejscu (np. filtry, kafelki produktów).
+
+5. Opieraj się na oczywistym języku i ikonach
+Tekst powinien być jasny, a nie „biznesowy” ani techniczny.
+
+Używaj zwyczajowych ikon, np. lupa = wyszukiwanie, koszyk = zakupy, dom = strona główna.
+
+Dodawaj krótkie etykiety lub podpowiedzi, jeśli ikona może być niejednoznaczna.
+
+6. Uczyń nawigację oczywistą
+Użytkownik zawsze powinien wiedzieć, gdzie jest i jak wrócić.
+
+Daj stałą nawigację (np. menu górne / dolne), zawsze w tym samym miejscu.
+
+Pokazuj „breadcrums” (ścieżkę) lub tytuły, żeby nie zgubił się w krokach.
+
+7. Pokazuj natychmiastową feedback
+Interfejs powinien reagować, bo brak reakcji jest odczytywany jako błąd lub „coś się wywaliło”.
+
+Po kliknięciu: animacja, zmiana koloru, krótki komunikat typu „Zapisano” lub „Wysyłamy…”.
+
+Błędy: opisz konkretnie, co jest nie tak i jak to naprawić (np. „Podaj poprawny e‑mail”).
+
+8. Dbaj o dostępność
+Intuicyjny = też możliwy do użycia dla osób z różnymi ograniczeniami.
+
+Wystarczający kontrast tekstu z tłem, rozmiar klikalnych elementów, możliwość dostosowania wielkości tekstu.
+
+Uwzględnij klawiaturę, czytniki ekranu i sensowną kolejność tabulacji.
+
+9. Testuj prototypy na prawdziwych ludziach
+Najlepsza intuicja projektanta nie zastąpi testów użytkownika.
+
+Zrób szybki prototyp (np. Figma, pen‑and‑paper) i poproś 4–5 osób o wykonanie typowych zadań, bez Twoich podpowiedzi.
+
+Zapisz, gdzie wahają się, gdzie klikają „źle” – to miejsca, które musisz uprościć.
+
+Jeśli chcesz, możesz opisać swoje konkretne narzędzie (aplikacja mobilna, panel admina, strona e‑commerce itd.), a pomogę Ci zaprojektować krok po kroku konkretny ekran z zasadami powyżej.'></textarea>
+    </div>
+
+    <div>
+      <label>Gemini:</label>
+      <textarea rows="6" placeholder='Projektowanie intuicyjnego interfejsu użytkownika (UI) to sztuka tworzenia czegoś, co z perspektywy odbiorcy staje się niemal „niewidzialne”. Jeśli interfejs jest naprawdę intuicyjny, ludzie po prostu wiedzą, jak z niego korzystać, bez konieczności czytania instrukcji czy zastanawiania się nad kolejnym krokiem.
+
+Aby osiągnąć ten efekt, warto oprzeć swój proces projektowy na sprawdzonych zasadach psychologii poznawczej i dobrych praktykach. Oto najważniejsze z nich:
+
+1. Poznaj model myślowy swoich użytkowników
+Zanim narysujesz pierwszy piksel, musisz wiedzieć, dla kogo projektujesz.
+
+Model myślowy to wyobrażenie użytkownika o tym, jak system powinien działać, oparte na jego dotychczasowych doświadczeniach. Jeśli Twoja aplikacja do zarządzania zadaniami działa zupełnie inaczej niż tradycyjny notatnik czy inne popularne aplikacje tego typu, użytkownik poczuje zagubienie.
+
+2. Trzymaj się sprawdzonych wzorców (Prawo Jakoba)
+Prawo Jakoba (stworzone przez Jakoba Nielsena) mówi, że użytkownicy spędzają większość swojego czasu na innych stronach i w aplikacjach. Oczekują więc, że Twój produkt będzie działał i zachowywał się podobnie do tych, które już znają.
+
+Nie wymyślaj koła na nowo: ikona lupy powinna otwierać wyszukiwarkę, logo w lewym górnym rogu powinno prowadzić na stronę główną, a trzy poziome kreski (hamburger) to menu. Złamanie tych konwencji drastycznie obniża intuicyjność.
+
+3. Zbuduj wyraźną hierarchię wizualną
+Użytkownicy nie czytają interfejsów – oni je skanują. Twoim zadaniem jest poprowadzenie ich wzroku dokładnie tam, gdzie chcesz.
+
+Rozmiar i waga: Najważniejsze elementy (np. nagłówki, główne przyciski akcji – CTA) powinny być większe lub pogrubione.
+
+Kontrast: Używaj koloru, aby wyróżnić to, co wymaga uwagi (np. czerwony dla błędów, wyraźny kolor dla przycisku "Kup").
+
+Biała przestrzeń (White space): Nie bój się pustej przestrzeni. Daje ona elementom „oddychać” i wyraźnie oddziela od siebie różne sekcje, co zapobiega przytłoczeniu informacjami.
+
+4. Ograniczaj wybór (Prawo Hicka)
+Im więcej opcji przedstawisz użytkownikowi, tym więcej czasu zajmie mu podjęcie decyzji.
+
+Zamiast pokazywać wszystkie możliwe funkcje naraz, ukryj te rzadziej używane w rozwijanych menu lub w ustawieniach zaawansowanych (tzw. postępujące ujawnianie – progressive disclosure).
+
+Ekran powinien skupiać się na jednym, głównym celu.
+
+5. Zapewnij natychmiastową informację zwrotną (Feedback)
+Każda akcja użytkownika musi spotkać się z reakcją systemu. Kiedy świat realny dostarcza nam fizycznych wrażeń (kliknięcie włącznika światła), świat cyfrowy musi je symulować.
+
+Jeśli coś się ładuje, pokaż spinner lub pasek postępu.
+
+Jeśli użytkownik najeżdża na przycisk (hover), zmień delikatnie jego kolor.
+
+Jeśli formularz został wysłany z błędem, natychmiast i jasno wskaż, w którym polu leży problem i jak go naprawić.
+
+6. Projektuj z myślą o błędach (i ułatwiaj ich naprawę)
+Ludzie klikają w złe miejsca i usuwają rzeczy przez przypadek. Intuicyjny interfejs wybacza błędy.
+
+Pytaj o potwierdzenie przy krytycznych akcjach (np. usunięcie konta).
+
+Opcja "Cofnij" jest często znacznie lepsza i mniej frustrująca dla użytkownika niż konieczność odpowiadania na irytujące pytania "Czy na pewno?".
+
+Szybka rada procesowa: Nigdy nie polegaj tylko na własnej intuicji. To, co jest intuicyjne dla Ciebie (twórcy), rzadko jest intuicyjne dla nowego użytkownika. Zawsze twórz proste makiety i pokazuj je realnym ludziom z prośbą: "Wykonaj dla mnie zadanie X w tej aplikacji". Obserwuj, gdzie się zacinają, i poprawiaj te miejsca.
+
+Nad jakim konkretnie projektem obecnie pracujesz – czy to aplikacja mobilna, strona internetowa, czy może coś zupełnie innego?'></textarea>
+    </div>
+
+    <h1> Pytanie 2 </h1>
+    <!-- ODPOWIEDZI -->
+    <div>
+      <label>ChatGPT:</label>
+      <textarea rows="6" placeholder='Świetne pytanie — większość problemów z UI wynika nie z braku umiejętności, tylko z powtarzania tych samych błędów. Poniżej masz najczęstsze z nich + konkretne sposoby, jak ich uniknąć 👇
+
+❌ 1. Przeładowany interfejs (za dużo wszystkiego)
+
+Problem:
+Za dużo przycisków, tekstów, opcji → użytkownik nie wie, gdzie kliknąć.
+
+Jak unikać:
+
+Stosuj zasadę: 1 ekran = 1 główny cel
+Ukrywaj mniej ważne rzeczy (np. w menu)
+Priorytetyzuj: co jest naprawdę potrzebne?
+❌ 2. Brak spójności
+
+Problem:
+Różne style przycisków, kolory znaczą różne rzeczy, chaos wizualny.
+
+Jak unikać:
+
+Stwórz prosty design system (kolory, fonty, komponenty)
+Używaj tych samych wzorców w całej aplikacji
+Nie zmieniaj znaczenia elementów (np. czerwony zawsze = błąd)
+❌ 3. Nieczytelność (słaby kontrast, złe fonty)
+
+Problem:
+Tekst jest trudny do przeczytania → użytkownik się frustruje.
+
+Jak unikać:
+
+Używaj odpowiedniego kontrastu (np. ciemny tekst na jasnym tle)
+Nie schodź zbyt nisko z rozmiarem fontu
+Testuj UI na różnych ekranach
+❌ 4. Brak feedbacku
+
+Problem:
+Klikasz i… nic się nie dzieje (albo nie wiadomo, co się dzieje).
+
+Jak unikać:
+
+Dodaj animacje kliknięcia / zmiany stanu
+Pokazuj ładowanie (spinner, progress bar)
+Informuj o błędach i sukcesach
+❌ 5. Zbyt skomplikowana nawigacja
+
+Problem:
+Użytkownik nie wie, gdzie jest i jak wrócić.
+
+Jak unikać:
+
+Maksymalnie upraszczaj strukturę
+Używaj znanych wzorców (menu, breadcrumbsy)
+Zawsze daj możliwość powrotu
+❌ 6. Projektowanie „pod siebie”
+
+Problem:
+„Mi się podoba” zamiast „użytkownik rozumie”.
+
+Jak unikać:
+
+Testuj na innych osobach
+Zbieraj feedback
+Obserwuj, jak ktoś używa Twojej aplikacji bez pomocy
+❌ 7. Ignorowanie urządzeń mobilnych
+
+Problem:
+Małe przyciski, brak responsywności, trudna obsługa na telefonie.
+
+Jak unikać:
+
+Projektuj najpierw mobile (mobile-first)
+Dbaj o duże, łatwe do kliknięcia elementy
+Testuj na prawdziwym telefonie
+❌ 8. Za dużo kroków do wykonania akcji
+
+Problem:
+Użytkownik musi przeklikać się przez 5 ekranów, żeby zrobić jedną rzecz.
+
+Jak unikać:
+
+Skracaj flow (np. logowanie, zakup)
+Usuwaj zbędne formularze
+Automatyzuj (np. zapamiętywanie danych)
+❌ 9. Ukrywanie ważnych funkcji
+
+Problem:
+Kluczowe rzeczy są schowane i trudne do znalezienia.
+
+Jak unikać:
+
+Najważniejsze akcje → zawsze widoczne
+Nie chowaj wszystkiego w menu
+Używaj wyróżnień (kolor, rozmiar)
+❌ 10. Brak testów
+
+Problem:
+Zakładasz, że UI jest dobry… ale nikt tego nie sprawdził.
+
+Jak unikać:
+
+Testy użytkowników (nawet 2–3 osoby robią różnicę)
+Prototypy (np. Figma)
+Iteracyjne poprawki
+💡 Najważniejsza zasada
+
+👉 Jeśli użytkownik musi się zastanawiać — UI jest źle zaprojektowany.
+
+Jeśli chcesz, mogę:
+
+przeanalizować Twój konkretny interfejs i wskazać błędy 🔍
+albo zrobić checklistę UI dopasowaną do Twojej aplikacji (np. tej mobilnej, którą tworzysz)'
+></textarea>
+    </div>
+
+    <div>
+      <label>DeepSeek:</label>
+      <textarea rows="6" placeholder='Najczęstsze błędy w projektowaniu UI i jak ich unikać
+1. Przeładowanie informacjami
+Błąd: Zbyt wiele elementów na jednym ekranie, chaos wizualny
+
+Rozwiązanie: Stosuj hierarchię wizualną, grupowanie treści, pozostawiając przestrzeń (white space)
+
+2. Niespójność
+Błąd: Różne style przycisków, ikon, czcionek w różnych częściach aplikacji
+
+Rozwiązanie: Stwórz system design tokens i komponentów, trzymaj się jednego arkusza stylów
+
+3. Ignorowanie standardów platformy
+Błąd: Projektowanie przycisków czy gestów niezgodnych z oczekiwaniami użytkowników (np. brak "wstecz" na Androidzie)
+
+Rozwiązanie: Poznaj wytyczne platform (Material Design, HIG) i stosuj je
+
+4. Zbyt małe elementy interaktywne
+Błąd: Małe przyciski, trudne do trafienia na dotykowym ekranie
+
+Rozwiązanie: Zapewnij obszar klikalny minimum 44x44px (dla dotyku)
+
+5. Słaby kontrast
+Błąd: Jasnoszary tekst na białym tle
+
+Rozwiązanie: Sprawdzaj kontrast (minimum 4.5:1 dla tekstu podstawowego)
+
+6. Ukrywanie ważnych funkcji za gestami lub hamburgerami
+Błąd: Kluczowe akcje dostępne dopiero po odkryciu przez użytkownika
+
+Rozwiązanie: Stosuj zasady widoczności – ważne akcje na wierzchu
+
+7. Nieprzemyślane stany ładowania i błędów
+Błąd: Brak informacji zwrotnej, użytkownik nie wie, czy coś się dzieje
+
+Rozwiązanie: Projektuj stany: ładowania, pusty, błędu, sukcesu
+
+8. Formularze bez walidacji i wskazówek
+Błąd: Brak informacji o wymaganych polach, błędy pokazywane dopiero po wysłaniu
+
+Rozwiązanie: Walidacja inline, etykiety widoczne cały czas, komunikaty błędów przy danym polu
+
+9. Projektowanie "dla siebie" zamiast dla użytkownika
+Błąd: Zakładanie, że użytkownik rozumie koncepcje jak projektant
+
+Rozwiązanie: Testy użyteczności z prawdziwymi użytkownikami, nie tylko opinie zespołu
+
+10. Zaniedbanie dostępności (a11y)
+Błąd: Brak obsługi czytników ekranu, nawigacji klawiaturą
+
+Rozwiązanie: Stosuj semantyczny HTML, ARIA atrybuty, testuj z narzędziami a11y
+
+Kluczowa zasada: Projektuj iteracyjnie i testuj z użytkownikami na każdym etapie – to pozwala wychwycić większość błędów, zanim trafią do finalnego produktu.
+
+'></textarea>
+    </div>
+
+    <div>
+      <label>Perplexity:</label>
+      <textarea rows="6" placeholder='Projektowanie interfejsów użytkownika (UI) często obfituje w błędy, które frustrują użytkowników i obniżają konwersje. Najczęstsze z nich wynikają z braku badań, przeładowania elementów i ignorowania dostępności.
+
+Przeładowany interfejs
+Zbyt wiele funkcji, animacji czy informacji na jednej stronie przytłacza użytkownika, utrudniając nawigację.
+
+Aby uniknąć, stosuj zasadę minimalizmu: ogranicz elementy do niezbędnych, używaj białego miejsca i grupuj treści logicznie.
+
+Testuj z użytkownikami, czy ekran nie powoduje overloadu informacyjnego.
+
+Nielogiczna nawigacja
+Brak intuicyjnego menu lub breadcrumbs powoduje, że użytkownicy gubią się i opuszczają stronę.
+
+Rozwiązanie: projektuj hierarchię opartą na potrzebach użytkownika, stosuj sticky menu i jasne etykiety kategorii.
+
+Różnicuj nawigację od architektury informacji – ta druga to struktura treści, nie tylko linki.
+
+Ignorowanie badań użytkowników
+Projektowanie "dla siebie" bez user research prowadzi do niepotrzebnych funkcji i spadku sprzedaży.
+
+Przeprowadzaj testy użyteczności, ankiety i A/B testing na wczesnych etapach.
+
+Twórz persony użytkowników, by skupić się na ich potrzebach, nie własnych założeniach.
+
+Brak responsywności
+Niedostosowanie do mobile ignoruje fakt, że większość ruchu pochodzi z urządzeń przenośnych.
+
+Stosuj mobile-first: projektuj najpierw dla smartfonów, używaj dużych touch targetów i testuj na wielu urządzeniach.
+
+Zapewnij płynne doświadczenie na desktopie, tablecie i mobile.
+
+Słaby kontrast i dostępność
+Niski kontrast kolorów czy brak alt textów wyklucza osoby z niepełnosprawnościami.
+
+Przestrzegaj WCAG: sprawdzaj kontrast narzędziami jak DesignA11Y i dodawaj opisy do ikon.
+
+Używaj prostego języka i mikrointerakcji dla feedbacku po akcjach użytkownika.
+
+Brak spójności wizualnej
+Różne czcionki, kolory czy przyciski dezorientują i obniżają wiarygodność.
+
+Twórz design system z jednolitą typografią (2-3 fonty), paletą kolorów i siatką 8-punktową.
+
+Utrzymuj konsekwencję w całym projekcie dla intuicyjności.'></textarea>
+    </div>
+
+    <div>
+      <label>Gemini:</label>
+      <textarea rows="6" placeholder='Projektowanie interfejsów użytkownika (UI) to sztuka szukania balansu między estetyką a użytecznością. Łatwo tu o potknięcia, zwłaszcza gdy zapominamy, że na końcu z naszego projektu będzie korzystał żywy człowiek, a nie my sami.
+
+Oto zestawienie najczęstszych błędów w projektowaniu UI oraz sprawdzone sposoby, jak ich unikać:
+
+1. Przeładowanie interfejsu (Clutter)
+To prawdopodobnie grzech główny wielu początkujących projektantów i menedżerów. Chęć pokazania wszystkich funkcji i informacji na jednym ekranie sprawia, że użytkownik czuje się przytłoczony (przebodźcowany) i nie wie, na czym skupić wzrok.
+
+Jak unikać: * Zaprzyjaźnij się z pustą przestrzenią (white space). Traktuj ją jako aktywny element projektu, który daje elementom "oddychać".
+
+Stosuj zasadę progresywnego ujawniania (progressive disclosure) – pokazuj tylko te informacje, które są absolutnie niezbędne na danym etapie, a resztę ukryj głębiej (np. pod przyciskiem "Pokaż więcej" lub w rozwijanym menu).
+
+Zbuduj silną hierarchię wizualną. Najważniejsze elementy (np. główny przycisk akcji - CTA) muszą wyróżniać się rozmiarem lub kolorem.
+
+2. Brak spójności wizualnej i funkcjonalnej
+Gdy na jednej podstronie przyciski są zaokrąglone i niebieskie, na innej kanciaste i zielone, a formularze zachowują się za każdym razem inaczej, użytkownik traci poczucie bezpieczeństwa i zaufanie do aplikacji.
+
+Jak unikać:
+
+Stwórz i rygorystycznie utrzymuj Design System (lub przynajmniej podstawowy Style Guide).
+
+Zdefiniuj jedną paletę kolorów, zestaw fontów, style przycisków, odstępy oraz stany elementów (np. hover, active, disabled).
+
+Wykorzystuj gotowe biblioteki komponentów, jeśli pracujesz w zespole programistycznym.
+
+3. Ignorowanie dostępności (Accessibility / a11y)
+Tworzenie szarego, cienkiego tekstu na jasnoszarym tle może wyglądać "nowocześnie" i minimalistycznie na ekranie projektanta z Retiną, ale dla osoby niedowidzącej, starszej lub korzystającej z telefonu w pełnym słońcu – interfejs staje się bezużyteczny.
+
+Jak unikać:
+
+Zawsze sprawdzaj kontrast (narzędziami takimi jak WebAIM Contrast Checker). Standard WCAG AA to absolutne minimum.
+
+Nie polegaj wyłącznie na kolorze do przekazywania informacji (np. błąd w formularzu oznaczaj nie tylko czerwoną ramką, ale też ikoną i tekstem pod spodem).
+
+Upewnij się, że rozmiar fontu (tzw. body text) wynosi zazwyczaj minimum 16px dla wygodnego czytania.
+
+4. Brak informacji zwrotnej (Feedbacku)
+Użytkownik klika "Wyślij", przycisk lekko mignął i... nic się nie dzieje. Ekran zamrożony. Użytkownik klika więc jeszcze 5 razy, co skutkuje wysłaniem pięciu takich samych formularzy lub błędem serwera. To powoduje ogromną frustrację.
+
+Jak unikać:
+
+System musi zawsze informować o swoim statusie. Jeśli akcja zajmie więcej niż ułamek sekundy, pokaż spinner lub pasek ładowania.
+
+Zawsze wyświetlaj jasne komunikaty sukcesu (np. "Wiadomość wysłana") lub błędu (np. "Brak połączenia z siecią. Spróbuj ponownie").
+
+Stosuj mikrointerakcje (np. delikatna zmiana koloru przycisku po najechaniu myszką), aby pokazać, że element jest klikalny.
+
+5. Niejasna i przekombinowana nawigacja
+Gdy użytkownik musi zgadywać, gdzie znajduje się w strukturze strony lub jak wrócić na ekran główny, to znak, że nawigacja leży. Dotyczy to też ukrywania kluczowych funkcji w "hamburger menu" na ekranach desktopowych, co zmusza do dodatkowych kliknięć.
+
+Jak unikać:
+
+Trzymaj się powszechnych konwencji. Logo w lewym górnym rogu powinno prowadzić na stronę główną, a koszyk w sklepie powinien być w prawym górnym rogu. Nie wymyślaj koła na nowo.
+
+Stosuj okruszki (breadcrumbs) w rozbudowanych serwisach, aby użytkownik zawsze wiedział, jak głęboko w strukturze się znajduje.
+
+Nazwy zakładek muszą być jednoznaczne (np. "Cennik" jest lepsze niż "Nasza magia").
+
+6. Skomplikowane formularze
+Zbyt duża liczba pól, brak oznaczonych pól obowiązkowych i irytująca walidacja, która krzyczy o błędzie dopiero po kliknięciu "Wyślij na samym dole" – to skuteczni zabójcy konwersji.
+
+Jak unikać:
+
+Pytaj tylko o to, co jest Ci w tym momencie niezbędne.
+
+Podziel długie formularze na mniejsze, logiczne kroki (tzw. wizard).
+
+Stosuj walidację w czasie rzeczywistym (inline validation) – informuj użytkownika o błędnym formacie maila, gdy tylko opuści dane pole, a nie na końcu całego procesu.
+
+Czy pracujesz obecnie nad jakimś konkretnym projektem interfejsu (np. aplikacją mobilną, stroną internetową lub panelem) i chciałbyś omówić jego specyficzne wyzwania?'></textarea>
+    </div>
+    <h1> Pytanie 3 </h1>
+    <div>
+      <label>ChatGPT: </label>
+      <textarea rows="6" placeholder='Poprawa dostępności strony internetowej (web accessibility, a11y) polega na tym, żeby z serwisu mogły wygodnie korzystać osoby z różnymi potrzebami — np. osoby niewidome, słabowidzące, niesłyszące, z ograniczeniami ruchowymi, dysleksją, ADHD czy korzystające tylko z klawiatury.
+
+Najważniejsze obszary:
+
+1. Struktura i semantyka HTML
+
+Używanie poprawnych znaczników pomaga czytnikom ekranu interpretować stronę.
+
+Przykłady:
+
+<h1>–<h6> dla nagłówków
+<nav> dla menu
+<main> dla głównej treści
+<button> zamiast klikanych <div>
+
+Dzięki temu technologie wspomagające lepiej rozumieją układ strony.
+
+2. Obsługa klawiatury
+
+Strona powinna działać bez myszki.
+
+Użytkownik powinien móc:
+
+przechodzić klawiszem Tab
+aktywować elementy przez Enter lub Spację
+widzieć, który element ma fokus
+
+Przydatny CSS:
+
+:focus {
+  outline: 2px solid blue;
+}
+3. Teksty alternatywne dla obrazów
+
+Każdy ważny obraz powinien mieć opis alt.
+
+Przykład:
+
+<img src="logo.png" alt="Logo firmy">
+
+Obrazy dekoracyjne:
+
+alt=""
+4. Odpowiedni kontrast kolorów
+
+Tekst musi być czytelny.
+
+Zalecenia wg World Wide Web Consortium / WCAG:
+
+minimum 4.5:1 dla zwykiego tekstu
+minimum 3:1 dla dużych nagłówków
+
+Nie opieraj informacji wyłącznie na kolorze:
+❌ „Pola czerwone są obowiązkowe”
+✅ „Pola oznaczone * są obowiązkowe”
+
+5. Formularze dostępne dla czytników
+
+Każde pole powinno mieć etykietę:
+
+<label for="email">Email:</label>
+<input id="email" type="email">
+
+Dodatkowo:
+
+komunikaty błędów powinny być jasne
+warto używać aria-describedby
+6. Napisy i transkrypcje multimediów
+
+Filmy i audio powinny mieć:
+
+napisy
+transkrypcje
+czasem audiodeskrypcję
+7. Responsywność i skalowanie
+
+Strona powinna działać przy:
+
+powiększeniu 200–400%
+różnych ekranach
+trybie poziomym/pionowym
+8. ARIA (gdy standardowy HTML nie wystarcza)
+
+ARIA pomaga technologiom wspomagającym.
+
+Przykład:
+
+<button aria-label="Zamknij okno">×</button>
+
+Ale zasada jest prosta: najpierw semantyczny HTML, ARIA tylko gdy trzeba.
+
+9. Czytelność treści
+krótkie akapity
+prosty język
+listy punktowane
+przewidywalna nawigacja
+10. Testowanie dostępności
+
+Warto testować narzędziami:
+
+Lighthouse
+axe DevTools
+NVDA
+VoiceOver
+
+Oraz ręcznie:
+
+odłącz myszkę i używaj tylko klawiatury
+powiększ stronę
+sprawdź tryb wysokiego kontrastu
+
+Najczęściej punktem odniesienia są wytyczne Web Content Accessibility Guidelines (WCAG 2.1 / 2.2). Na uczelni albo egzaminie zwykle wystarczy wspomnieć o semantycznym HTML, klawiaturze, altach, kontraście, formularzach i WCAG.'></textarea>
+    </div>
+    <div>
+      <label>Deepseek: </label>
+      <textarea rows="6" placeholder='Poprawa dostępności (accessibility) strony internetowej to proces, który sprawia, że witryna jest użyteczna dla jak najszerszej grupy użytkowników, w tym osób z różnymi niepełnosprawnościami (wzroku, słuchu, ruchu, poznawczymi). Oto kluczowe obszary i konkretne działania:
+
+1. Struktura i semantyka HTML
+Nagłówki hierarchiczne (<h1>–<h6>): Używaj ich w logicznej kolejności, aby użytkownicy czytników ekranu mogli łatwo nawigować.
+
+Listy (<ul>, <ol>, <li>): Stosuj do oznaczania list, nie tylko do wizualnego wcięcia.
+
+Przyciski i linki: Używaj <button> do akcji (np. wysyłanie formularza) i <a href> do nawigacji – nie twórz pseudoprzycisków z <div>.
+
+2. Treść czytelna dla każdego
+Kontrast kolorów: Zachowaj współczynnik kontrastu co najmniej 4,5:1 dla tekstu normalnego i 3:1 dla dużego tekstu (zgodnie z WCAG 2.1).
+
+Rozmiar tekstu: Używaj jednostek względnych (np. em, rem), aby użytkownik mógł powiększyć tekst bez łamania układu.
+
+Język prosty i zrozumiały: Unikaj skomplikowanych terminów, skrótów (wyjaśnij je przy pierwszym użyciu), długich akapitów.
+
+3. Nawigacja i interakcje klawiaturowe
+Obsługa klawiatury: Wszystkie funkcje muszą być dostępne za pomocą klawisza Tab i Enter/Space. Użytkownicy z niepełnosprawnością ruchową często nie używają myszy.
+
+Focus widoczny: Zapewnij wyraźny wizualny wskaźnik dla elementu aktualnie fokusowanego (np. widoczna ramka, zmiana tła).
+
+Pomijanie nawigacji (skip link): Dodaj ukryty link na początku strony „Przejdź do treści głównej”, aby ominąć powtarzające się menu.
+
+4. Obrazy i multimedia
+Tekst alternatywny (alt): Opisz krótko zawartość i funkcję obrazu. Dla obrazów dekoracyjnych użyj pustego alt="".
+
+Transkrypcje i napisy: Dla filmów i nagrań audio dostarcz transkrypcję tekstową oraz napisy rozszerzone (dla osób głuchych i niedosłyszących).
+
+Unikaj treści migoczących: Błyski powyżej 3 Hz mogą wywołać ataki padaczki fotogenicznej.
+
+5. Formularze
+Etykiety (<label>): Każde pole formularza musi mieć powiązaną etykietę, czytaną przez czytniki ekranu.
+
+Komunikaty błędów: Nie polegaj tylko na kolorze – podaj wyraźny tekstowy opis błędu i podpowiedź, jak go poprawić.
+
+Grupowanie pól: Używaj <fieldset> i <legend> dla grup pól (np. dane adresowe, płeć).
+
+6. Elastyczność i adaptacyjność
+Responsywność: Strona musi działać poprawnie na różnych urządzeniach i przy powiększeniu do 200% bez utraty funkcjonalności.
+
+Możliwość zatrzymania animacji: Daj użytkownikowi opcję wstrzymania przewijanych treści (carousel) lub animacji (preferencja prefers-reduced-motion w CSS).
+
+7. Testowanie z rzeczywistymi użytkownikami
+Narzędzia automatyczne (np. WAVE, axe, Lighthouse) – wykryją ok. 30–40% problemów.
+
+Testy ręczne:
+
+Nawiguj samą klawiaturą.
+
+Użyj czytnika ekranu (NVDA, VoiceOver, TalkBack).
+
+Sprawdź kontrast za pomocą narzędzia Colour Contrast Analyser.
+
+Testy z użytkownikami – osoby z różnymi niepełnosprawnościami wskażą realne bariery.
+
+8. Zgodność z WCAG
+Dąż do spełnienia poziomu AA standardu WCAG 2.1 (lub nowszego 2.2). Punktem wyjścia mogą być 4 zasady: Postrzegalność, Funkcjonalność, Zrozumiałość, Solidność (Perceivable, Operable, Understandable, Robust – POUR).
+
+Przykład prostego usprawnienia:
+html
+<!-- Źle: -->
+<div class="button" onclick="submit()">Wyślij</div>
+
+<!-- Dobrze: -->
+<button onclick="submit()">Wyślij</button>
+Podsumowując: Poprawa dostępności nie jest tylko technicznym wyzwaniem – to inwestycja w lepszą użyteczność dla wszystkich (w tym osób starszych, z tymczasową niepełnosprawnością, używających urządzeń mobilnych w trudnych warunkach). Wdrażaj zmiany stopniowo, zaczynając od najważniejszych elementów (np. klawiatura, kontrast, alt).'></textarea>
+    </div>
+    <div>
+      <label>Perplexibility: </label>
+      <textarea rows="6" placeholder='Dostępność strony internetowej poprawisz, projektując ją tak, by była wygodna dla osób korzystających z klawiatury, czytników ekranu, urządzeń mobilnych i osób z różnymi ograniczeniami wzroku, słuchu lub poznawczymi.
+
+Najważniejsze działania
+Zapewnij wysoki kontrast tekstu i tła oraz możliwość powiększania tekstu bez psucia układu strony.
+
+Dodawaj tekst alternatywny do obrazów i innych treści nietekstowych, aby czytniki ekranu mogły je odczytać.
+
+Używaj poprawnej struktury nagłówków i semantycznego HTML, żeby treść była logiczna i łatwa do nawigacji.
+
+Zadbaj o pełną obsługę klawiaturą, w tym menu, formularze i zamykanie okien pop-up.
+
+Ustaw atrybut języka strony, aby technologie asystujące poprawnie odczytywały treść.
+
+Projektuj formularze i komunikaty błędów tak, by były jasne, zrozumiałe i jednoznaczne.
+
+Unikaj elementów, które migają, zasłaniają treść albo trudno je zamknąć, szczególnie na urządzeniach mobilnych.
+
+Podejście według WCAG
+Dobre praktyki dostępności zwykle grupuje się w cztery zasady: strona ma być postrzegalna, funkcjonalna, zrozumiała i kompatybilna z technologiami wspomagającymi. W praktyce oznacza to, że użytkownik powinien móc odebrać treść, obsłużyć interfejs, zrozumieć komunikaty i korzystać z różnych przeglądarek oraz czytników ekranu.
+
+Dla różnych użytkowników
+Osoby niewidome skorzystają z tekstów alternatywnych, poprawnych nagłówków i atrybutu języka strony. Osoby z ograniczeniami ruchowymi potrzebują pełnej obsługi klawiaturą i wyraźnego fokusu elementów interaktywnych. Osoby starsze lub z problemami poznawczymi zyskują na prostym języku, spójnym układzie i przewidywalnej nawigacji.
+
+Praktyczny przykład
+Jeśli masz przycisk „Wyślij”, powinien być możliwy do użycia klawiaturą, mieć czytelny opis, a po błędzie formularza pokazać konkretną informację, co trzeba poprawić. Jeśli na stronie jest grafika informacyjna, jej opis w alt powinien przekazywać sens obrazu, a nie tylko mówić „zdjęcie”.
+
+Co warto sprawdzić
+Dobrym testem jest przejście całej strony samą klawiaturą, sprawdzenie czytnikiem ekranu oraz ocena kontrastu i czytelności na telefonie. Warto też regularnie robić audyt zgodności z WCAG, bo dostępność najlepiej utrzymać jako stały element procesu projektowania i wdrażania.
+
+'></textarea>
+    </div>
+    <div>
+      <label>Gemini: </label>
+      <textarea rows="6" placeholder='Poprawa dostępności (accessibility, często skracana jako a11y) to proces, który sprawia, że z Twojej strony internetowej mogą swobodnie korzystać wszyscy użytkownicy, niezależnie od ich ograniczeń ruchowych, wzrokowych, słuchowych czy poznawczych.
+
+Opiera się to na międzynarodowych wytycznych WCAG (Web Content Accessibility Guidelines). Oto najważniejsze kroki podzielone na kluczowe obszary, które pomogą Ci ulepszyć dostępność witryny:
+
+1. Struktura i Kod (Semantyczny HTML)
+Używanie odpowiednich tagów HTML to fundament dostępności. Pomaga to technologiom asystującym (np. czytnikom ekranu) zrozumieć, co znajduje się na stronie.
+
+Logiczna struktura nagłówków: Używaj tagów od <h1> do <h6> w odpowiedniej kolejności. Nie pomijaj poziomów (np. nie skacz z <h1> od razu do <h3>).
+
+Elementy semantyczne: Zamiast budować wszystko na tagach <div>, używaj tagów opisujących znaczenie: <nav>, <main>, <article>, <header>, <footer>.
+
+Prawidłowe formularze: Każde pole formularza (np. <input>) musi mieć przypisaną etykietę <label>. Używaj odpowiednich typów inputów (np. type="email").
+
+Atrybuty ARIA (Accessible Rich Internet Applications): Stosuj je tylko wtedy, gdy czysty HTML nie wystarcza do opisania dynamicznych elementów (np. rozwijanych menu, modali). Pamiętaj o zasadzie: najlepsza ARIA to brak ARIA (użyj natywnego HTML, jeśli to możliwe).
+
+2. Nawigacja i Obsługa z Klawiatury
+Wielu użytkowników (np. z niepełnosprawnością ruchową lub niewidomych) nie używa myszki.
+
+Pełna obsługa klawiaturą: Upewnij się, że przez całą stronę można nawigować za pomocą klawisza Tab (przechodzenie do przodu) i Shift + Tab (cofanie), a elementy interaktywne można aktywować klawiszami Enter lub Spacja.
+
+Widoczny stan Focus: Element, na którym obecnie znajduje się użytkownik nawigujący klawiaturą, musi być wyraźnie zaznaczony (np. wyraźna obramówka wokół przycisku lub linku). Nigdy nie używaj w CSS reguły outline: none; bez zapewnienia alternatywy.
+
+Skip links (linki pomijające): Dodaj ukryty link na samej górze strony, np. "Przejdź do głównej treści", który pojawia się po wciśnięciu klawisza Tab. Pozwala to użytkownikom pominąć powtarzające się menu na każdej podstronie.
+
+3. Aspekty Wizualne (Design)
+Wygląd strony musi być czytelny dla osób niedowidzących, starszych oraz osób z daltonizmem.
+
+Odpowiedni kontrast: Tekst musi wyraźnie odcinać się od tła. Zgodnie z WCAG (poziom AA), minimalny współczynnik kontrastu dla standardowego tekstu to 4.5:1, a dla dużego tekstu 3:1.
+
+Nie polegaj tylko na kolorze: Informacje nie mogą być przekazywane wyłącznie za pomocą koloru. Na przykład, jeśli błąd w formularzu zaznaczasz na czerwono, dodaj również ikonę ostrzegawczą lub tekst z komunikatem błędu.
+
+Skalowalność tekstu: Użytkownicy powinni móc powiększyć tekst na stronie do 200% bez utraty funkcjonalności i bez rozjeżdżania się układu (nie blokuj powiększania w meta tagu viewport).
+
+4. Treść i Multimedia
+Sposób, w jaki piszesz i prezentujesz materiały, ma ogromne znaczenie dla osób z niepełnosprawnościami poznawczymi lub sensorycznymi.
+
+Teksty alternatywne (alt text): Dodawaj atrybut alt do każdego obrazka <img>. Jeśli obrazek niesie informacje, opisz krótko, co na nim jest. Jeśli pełni tylko funkcję dekoracyjną, zostaw pusty atrybut alt="" (dzięki temu czytnik ekranu go zignoruje).
+
+Zrozumiały język: Pisz prosto, unikaj żargonu i zbyt długich, skomplikowanych zdań. Zadbaj o przejrzyste formatowanie (listy, krótkie akapity).
+
+Opisy linków: Linki powinny jasno wskazywać cel. Unikaj tekstów w stylu "kliknij tutaj" lub "więcej". Lepsze będzie "Przeczytaj raport o dostępności".
+
+Napisy i transkrypcje: Filmy wideo powinny posiadać napisy dla osób niesłyszących, a podcasty/audio – tekstowe transkrypcje. Unikaj też multimediów, które odtwarzają się automatycznie z dźwiękiem.
+
+Jak zacząć sprawdzanie dostępności?
+Najprościej na początek użyć darmowych narzędzi automatycznych (np. wtyczek do przeglądarki takich jak WAVE lub narzędzia Lighthouse wbudowanego w Google Chrome), a następnie spróbować obsłużyć własną stronę wyłącznie za pomocą klawiatury.
+
+Czy pracujesz obecnie nad konkretną stroną i chciał(a)byś skupić się na jednym z tych obszarów, na przykład na ulepszeniu kodu pod kątem czytników ekranu lub na dobrych praktykach projektowania?'></textarea>
+    </div>
+
+    <!-- OCENA -->
+    <div>
+      <label>Ocena jakości odpowiedzi (1–5):</label><br>
+      <br>
+      ChatGPT:
+      <input type="number" min="1"  max="5" value="4"><br><br>
+
+      DeepSeek:
+      <input type="number" min="1" max="5" value="3"><br><br>
+
+      Perplexity:
+      <input type="number" min="1" max="5"value="4"><br><br>
+
+      Gemini:
+      <input type="number" min="1" max="5" value="3">
+    </div>
+
+    <!-- ANALIZA -->
+    <div>
+      <label>Który model był najlepszy i dlaczego?</label>
+      <textarea rows="4" placeholder='Najlepszy model był ChatGPT. NIe tyko dlatego że uzywam go na co dzień ale to też, inaczej bym innego używał. Chociaż każdy ma silne i złe strony. ChatGPT to taki szybki poradnik do życia i pracy. Z słabych stron słaby naukowo i researchowo. Jako zaleta - wyjaśnienie na palcach kenkretnych rzeczy w aplikacji, krok za krokiem, chociaż czasem to wada, przemówienie zbyt proste i za dużo ikonek.Przy kopiowaniu trzeba je usuwać. Mimo to najbardziej dostepnie i konkretnie podchodzi to pytania'></textarea>
+    </div>
+
+    <div>
+      <label>Różnice między modelami:</label>
+      <textarea rows="4" placeholder="Odpowiedzi różniły się przede wszystkim stylem przekazywaniem wiedzy i balansem między teorią a praktyką. ChatGPT dobrze sie sprawdza w codziennej pracy, Deepseek podobnie ale już odwołuje się do konkretnych standardów, dobrych praktyk itp. Perplexity bardziej researchowo i się nadaje do pisania dokumentacji czy głębokiego badania. Gemini praktycznie oraz psychologicznie, odwołujac się do prawa, psychologii przekaz ma akademicki charakter"></textarea>
+    </div>
+
+    <div>
+      <label>Jak można wykorzystać te modele w UX?</label>
+      <textarea rows="4" placeholder="Modele AI można wykorzystywac na róznych etapach projektowania projektu. Perplexity na początku podczas tworzenia idei, pomysłu, i na podsumowaniu, pisaniu dokumentacji. Podczas pracy pozostałe 3 do wyboru szczerze. W planowaniu większych bloków pracy Deepsek lub Gemini, a gdzie dobrze postawić przecinek lub jakie tło wybrać - ChatGPT. Można oczywiscie użyc jednego modelu ale z niektórych stron będziesz ograniczony. A w połaczeniu wyjdzie super-projekt "></textarea>
+    </div>
+
+    <div>
+      <label>Ograniczenia modeli:</label>
+      <textarea rows="4" placeholder="Modele sztucznej inteligencji mimo dużych możliwości mają też swoje ograniczenia. Przede wszystkim nie znają realnych użytkowników danego projektu ani pełnego kontekstu biznesowego, jeśli nie zostanie im on dokładnie opisany. Potrafią podawać bardzo dobre pomysły, ale czasami są zbyt ogólne albo odwrotnie — zbyt pewne siebie mimo niepełnych danych. Nie zawsze też podają źródła informacji, dlatego przy bardziej naukowych lub technicznych tematach warto wszystko dodatkowo zweryfikować. Kolejnym ograniczeniem jest to, że modele nie zastąpią prawdziwych testów z użytkownikami, obserwacji zachowań czy doświadczenia projektanta. Mogą bardzo dobrze wspierać proces UX, ale same nie podejmą najlepszej decyzji za człowieka w realnym projekcie"></textarea>
+    </div>
+
+    <!-- NAWIGACJA -->
+    <div>
+      <button type="button" onclick="window.location.href='index.html'">
+        Wróć do ankiety
+      </button>
+    </div>
+
+  </form>
+
+</body>
+</html>

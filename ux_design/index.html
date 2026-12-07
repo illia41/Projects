@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ankieta UI/UX Allegro</title>
+  <link rel="Stylesheet" href="style.css">
+</head>
+<body>
+  <button type="button" onclick="window.location.href='comparison.html'">
+        tu porównania modeli AI 
+      </button>
+
+  <h1>Ankieta dotycząca UI/UX strony Allegro</h1>
+
+  <form action="res.html" method="get">
+
+    <div>
+      <label for="pytanie1">1. Jak często korzystasz z Allegro?</label><br>
+      <select id="pytanie1" name="pytanie1">
+        <option value="">-- Wybierz --</option>
+        <option value="codziennie">Codziennie</option>
+        <option value="kilka_razy_w_tygodniu">Kilka razy w tygodniu</option>
+        <option value="kilka_razy_w_miesiacu">Kilka razy w miesiącu</option>
+        <option value="rzadziej">Rzadziej</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie2">2. Jak oceniasz przejrzystość strony głównej Allegro?</label><br>
+      <input type="number" id="pytanie2" name="pytanie2" min="1" max="5">
+    </div>
+
+    <br>
+
+    <div>
+      <label>3. Czy łatwo znajdujesz interesujące Cię produkty?</label><br>
+      <input type="radio" id="p3_1" name="pytanie3" value="tak">
+      <label for="p3_1">Tak</label><br>
+
+      <input type="radio" id="p3_2" name="pytanie3" value="raczej_tak">
+      <label for="p3_2">Raczej tak</label><br>
+
+      <input type="radio" id="p3_3" name="pytanie3" value="raczej_nie">
+      <label for="p3_3">Raczej nie</label><br>
+
+      <input type="radio" id="p3_4" name="pytanie3" value="nie">
+      <label for="p3_4">Nie</label>
+    </div>
+
+    <br>
+
+    <div>
+      <label>4. Które elementy interfejsu sprawiają Ci największą trudność?</label>
+      
+      <br><input type="checkbox" id="p4_1" name="pytanie4[]" value="wyszukiwarka">
+      <label for="p4_1">Wyszukiwarka</label><br>
+
+      <input type="checkbox" id="p4_2" name="pytanie4[]" value="filtry_produktow">
+      <label for="p4_2">Filtry produktów</label><br>
+
+      <input type="checkbox" id="p4_3" name="pytanie4[]" value="kategorie">
+      <label for="p4_3">Kategorie</label><br>
+
+      <input type="checkbox" id="p4_4" name="pytanie4[]" value="koszyk">
+      <label for="p4_4">Koszyk</label><br>
+
+      <input type="checkbox" id="p4_5" name="pytanie4[]" value="proces_zakupu">
+      <label for="p4_5">Proces zakupu</label><br>
+
+      <input type="checkbox" id="p4_6" name="pytanie4[]" value="inne">
+      <label for="p4_6">Inne</label>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie5">5. Jak oceniasz działanie wyszukiwarki produktów?</label><br>
+      <input type="number" id="pytanie5" name="pytanie5" min="1" max="5">
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie6">6. Czy korzystasz z filtrów (np. cena, lokalizacja, stan)?</label><br>
+      <select id="pytanie6" name="pytanie6">
+        <option value="">-- Wybierz --</option>
+        <option value="zawsze">Zawsze</option>
+        <option value="czesto">Często</option>
+        <option value="rzadko">Rzadko</option>
+        <option value="nigdy">Nigdy</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie7">7. Jak oceniasz czytelność kart produktu (zdjęcia, opis, cena)?</label><br>
+      <input type="number" id="pytanie7" name="pytanie7" min="1" max="5">
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie8">8. Co najbardziej przeszkadza Ci podczas korzystania z Allegro?</label><br>
+      <textarea id="pytanie8" name="pytanie8" rows="4" cols="50"></textarea>
+    </div>
+
+    <br>
+
+    <div>
+      <label>9. Czy proces zakupu (dodanie do koszyka → płatność) jest dla Ciebie intuicyjny?</label><br>
+      <input type="radio" id="p9_1" name="pytanie9" value="tak">
+      <label for="p9_1">Tak</label><br>
+
+      <input type="radio" id="p9_2" name="pytanie9" value="raczej_tak">
+      <label for="p9_2">Raczej tak</label><br>
+
+      <input type="radio" id="p9_3" name="pytanie9" value="raczej_nie">
+      <label for="p9_3">Raczej nie</label><br>
+
+      <input type="radio" id="p9_4" name="pytanie9" value="nie">
+      <label for="p9_4">Nie</label>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie10">10. Jakie funkcje chciał(a)byś dodać lub ulepszyć na Allegro?</label><br>
+      <textarea id="pytanie10" name="pytanie10" rows="4" cols="50"></textarea>
+    </div>
+
+    <br>
+
+    <div>
+      <label for="pytanie11">11. Czy korzystasz z Allegro na urządzeniach mobilnych?</label><br>
+      <select id="pytanie11" name="pytanie11">
+        <option value="">-- Wybierz --</option>
+        <option value="tak_glownie_mobilnie">Tak, głównie mobilnie</option>
+        <option value="tak_ale_rzadziej">Tak, ale rzadziej</option>
+        <option value="nie">Nie</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <label>12. Które elementy UX uważasz za najbardziej przydatne?</label><br>
+      <input type="checkbox" id="p12_1" name="pytanie12[]" value="opinie_o_produkcie">
+      <label for="p12_1">Opinie o produkcie</label><br>
+
+      <input type="checkbox" id="p12_2" name="pytanie12[]" value="oceny_sprzedawcy">
+      <label for="p12_2">Oceny sprzedawcy</label><br>
+
+      <input type="checkbox" id="p12_3" name="pytanie12[]" value="zdjecia_od_uzytkownikow">
+      <label for="p12_3">Zdjęcia od użytkowników</label><br>
+
+      <input type="checkbox" id="p12_4" name="pytanie12[]" value="sugestie_podobnych_produktow">
+      <label for="p12_4">Sugestie podobnych produktów</label><br>
+
+      <input type="checkbox" id="p12_5" name="pytanie12[]" value="historia_przegladania">
+      <label for="p12_5">Historia przeglądania</label><br>
+
+      <input type="checkbox" id="p12_6" name="pytanie12[]" value="inne">
+      <label for="p12_6">Inne</label>
+    </div>
+
+    <br>
+
+    <button type="submit">Wyślij ankietę</button>
+    <button type="reset">Wyczyść formularz</button>
+
+  </form>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
